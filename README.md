@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <b>A powerful WhatsApp bot with 357+ commands</b><br/>
+  <b>A powerful WhatsApp bot with 343+ commands</b><br/>
   <i>AI • Football • Games • Economy • Islamic • Downloads • Converter Suite • Group Management</i>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Commands-357+-blue?style=flat-square" alt="Commands"/>
+  <img src="https://img.shields.io/badge/Commands-343+-blue?style=flat-square" alt="Commands"/>
   <img src="https://img.shields.io/badge/Node.js-18+-green?style=flat-square&logo=node.js" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Baileys-7.0.0--rc13-orange?style=flat-square" alt="Baileys"/>
   <img src="https://img.shields.io/badge/License-No_Selling-red?style=flat-square" alt="License"/>
@@ -76,19 +76,19 @@ Edit `.env` (or `config.js`) to customize your bot:
 
 ---
 
-## 📋 Features — 357 Commands
+## 📋 Features — 343 Commands
 
-### 🤖 Ai `20 commands`
-`ai` · `chatgpt` · `chatpdf` · `claude` · `dalle` · `deepsearch` · `deepseek` · `editimg` · `gemini` · `gpt` · `grok` · `imagine` · `llama` · `mixtral` · `openrouter` · `perplexity` · `removebg` · `solve` · `translate` · `vision`
+### 🤖 Ai `18 commands`
+`ai` · `chatgpt` · `chatpdf` · `claude` · `deepsearch` · `deepseek` · `editimg` · `gemini` · `grok` · `imagine` · `llama` · `mixtral` · `openrouter` · `perplexity` · `removebg` · `solve` · `translate` · `vision`
 
 ### 📦 Converter `4 commands`
-`Bass Boosted` · `sticker.webp` · `tomp3` · `toptt`
+`Bass Boosted` · `tomp3` · `toptt` · `tovideo`
 
 ### 📥 Download `16 commands`
 `apk` · `facebook` · `img` · `instagram` · `lyrics` · `mediafire` · `mediainfo` · `pinterest` · `play` · `song` · `spotify` · `tiktok` · `twitter` · `wallpaper` · `yt` · `ytsearch`
 
-### 💰 Economy `30 commands`
-`Fruit` · `auction` · `balance` · `bet` · `bounty` · `buy` · `crime` · `daily` · `deposit` · `duel` · `gamble` · `gift` · `heist` · `inventory` · `loan` · `lottery` · `networth` · `payback` · `register` · `richest` · `rob` · `sell` · `slots` · `trade` · `transfer` · `weekly` · `withdraw` · `work` · `🐟 Small Fish` · `🪨 Stone`
+### 💰 Economy `29 commands`
+`Fruit` · `auction` · `balance` · `bet` · `bounty` · `buy` · `crime` · `daily` · `deposit` · `duel` · `gamble` · `gift` · `heist` · `inventory` · `loan` · `lottery` · `networth` · `payback` · `register` · `rob` · `sell` · `slots` · `trade` · `transfer` · `weekly` · `withdraw` · `work` · `🐟 Small Fish` · `🪨 Stone`
 
 ### 📦 Flagship / meme `1 command`
 `Phantom Corp`
@@ -96,26 +96,23 @@ Edit `.env` (or `config.js`) to customize your bot:
 ### 📦 Football `1 command`
 `Premier League`
 
-### 🎮 Fun `42 commands`
-`8ball` · `Vine Boom` · `advice` · `aesthetic` · `ask` · `birthday` · `choose` · `compatibility` · `compliment` · `confess` · `couple` · `dare` · `emojimix` · `fact` · `fakeinfo` · `flip` · `fortune` · `gaytest` · `hack` · `horoscope` · `joke` · `meme` · `mock` · `pickup` · `quote` · `quotepic` · `rate` · `react` · `reverse` · `roast` · `roll` · `rps` · `say` · `ship` · `simp` · `trivia` · `truth` · `ttt` · `tweet` · `typewriter` · `wasted` · `wordchain`
+### 🎮 Fun `40 commands`
+`8ball` · `Vine Boom` · `advice` · `aesthetic` · `birthday` · `choose` · `compatibility` · `compliment` · `confess` · `couple` · `dare` · `emojimix` · `fact` · `fakeinfo` · `flip` · `fortune` · `gaytest` · `hack` · `horoscope` · `joke` · `meme` · `mock` · `pickup` · `quote` · `quotepic` · `rate` · `react` · `reverse` · `roast` · `roll` · `rps` · `say` · `ship` · `simp` · `truth` · `ttt` · `tweet` · `typewriter` · `wasted` · `wordchain`
 
-### 🕹️ Games `24 commands`
-`2048` · `Cat` · `Dog` · `Rabbit` · `Slash` · `Slime` · `blackjack` · `charades` · `connect4` · `dungeon` · `emojiguess` · `flagquiz` · `guess` · `hangman` · `mathquiz` · `minesweeper` · `quiz` · `riddle` · `scramble` · `snake` · `tictactoe` · `typingrace` · `wordle` · `wouldyourather`
+### 🕹️ Games `23 commands`
+`2048` · `Cat` · `Dog` · `Rabbit` · `Slash` · `Slime` · `blackjack` · `charades` · `connect4` · `dungeon` · `emojiguess` · `flagquiz` · `guess` · `hangman` · `mathquiz` · `minesweeper` · `quiz` · `riddle` · `scramble` · `snake` · `typingrace` · `wordle` · `wouldyourather`
 
 ### 📌 General `13 commands`
 `alive` · `changelog` · `help` · `info` · `menu` · `owner` · `ping` · `repo` · `report` · `stats` · `store` · `support` · `uptime`
 
-### 👥 Group `68 commands`
-`activity` · `add` · `admins` · `analytics` · `announce` · `anonymous` · `antibadword` · `antibot` · `antidelete` · `antiflood` · `antiforeign` · `antilink` · `antispam` · `antistatus` · `ar` · `autoreact` · `ban` · `bizhours` · `chatfilter` · `chatrank` · `del` · `demote` · `disallow` · `gbackup` · `goodbye` · `groupinfo` · `grouplog` · `groupreset` · `grouptransfer` · `hidetag` · `kick` · `kickall` · `leaderboard` · `link` · `list` · `mediaonly` · `members` · `modstats` · `mute` · `muteall` · `notes` · `pin` · `poll` · `promote` · `purge` · `recap` · `resetwarn` · `revoke` · `rules` · `setdesc` · `setgoodbye` · `setgrouppp` · `seticon` · `setname` · `setwelcome` · `sgroupadd` · `slowmode` · `tag` · `tagall` · `tempban` · `unmute` · `votekick` · `warn` · `welcome` · `whisper` · `whitelist` · `wrapped` · `🆕 Newbie`
+### 👥 Group `64 commands`
+`activity` · `add` · `admins` · `analytics` · `announce` · `anonymous` · `antibadword` · `antidelete` · `antiflood` · `antiforeign` · `antilink` · `antispam` · `antistatus` · `ar` · `autoreact` · `ban` · `bizhours` · `chatrank` · `del` · `demote` · `disallow` · `gbackup` · `goodbye` · `groupinfo` · `groupreset` · `grouptransfer` · `hidetag` · `kick` · `kickall` · `leaderboard` · `link` · `list` · `mediaonly` · `members` · `modstats` · `mute` · `muteall` · `notes` · `pin` · `poll` · `promote` · `purge` · `recap` · `resetwarn` · `revoke` · `rules` · `setdesc` · `setgoodbye` · `setgrouppp` · `setname` · `setwelcome` · `sgroupadd` · `slowmode` · `tag` · `tagall` · `tempban` · `unmute` · `votekick` · `warn` · `welcome` · `whisper` · `whitelist` · `wrapped` · `🆕 Newbie`
 
-### 🕌 Islamic `27 commands`
-`Adam (AS)` · `Mishary Rashid Alafasy` · `Sahih al-Bukhari` · `asmaul` · `dhikr` · `dua` · `duas99` · `fasting` · `fiqh` · `hajj` · `hijri` · `iftar` · `islamicdate` · `islamichistory` · `islamicname` · `islamicquiz` · `juz` · `prayer` · `quran` · `ramadan` · `sadaqah` · `sahih` · `schedule` · `seerah` · `surah` · `tafsir` · `zakat`
+### 🕌 Islamic `26 commands`
+`Adam (AS)` · `Mishary Rashid Alafasy` · `Sahih al-Bukhari` · `asmaul` · `dhikr` · `dua` · `duas99` · `fasting` · `fiqh` · `hajj` · `iftar` · `islamicdate` · `islamichistory` · `islamicname` · `islamicquiz` · `islamicschedule` · `juz` · `prayer` · `quran` · `ramadan` · `sadaqah` · `sahih` · `seerah` · `surah` · `tafsir` · `zakat`
 
 ### 🎬 Media `11 commands`
 `addtext` · `blur` · `circle` · `deepfry` · `enhance` · `gif` · `grayscale` · `invert` · `pixelate` · `triggered` · `trim`
-
-### 📦 Other `1 command`
-`video-dl`
 
 ### 👑 Owner `32 commands`
 `Google Gemini` · `addsudo` · `anticall` · `autoread` · `autoreply` · `autostatusview` · `autotyping` · `block` · `broadcast` · `busautoreply` · `chatbot` · `clear` · `eval` · `exec` · `feedback` · `fullbackup` · `globalban` · `hideinimg` · `logmessages` · `maintenance` · `premium` · `private` · `resetdb` · `restart` · `restore` · `revealimg` · `setprefix` · `shutdown` · `train` · `unblock` · `update` · `voicebot`
@@ -123,14 +120,14 @@ Edit `.env` (or `config.js`) to customize your bot:
 ### 📦 Plugins `1 command`
 `plugins`
 
-### 🔍 Search `12 commands`
-`anime` · `animesearch` · `antonym` · `book` · `country` · `detectlang` · `imdb` · `manga` · `nasa` · `recipe` · `synonym` · `urban`
+### 🔍 Search `11 commands`
+`anime` · `antonym` · `book` · `country` · `detectlang` · `imdb` · `manga` · `nasa` · `recipe` · `synonym` · `urban`
 
 ### 📦 Tools `1 command`
 `🎣 Carbon Fishing Rod`
 
-### 🔧 Utility `52 commands`
-`Python 3` · `addsticker` · `afk` · `afklist` · `avatar` · `base64` · `bmi` · `calc` · `carbon` · `chart` · `color` · `count` · `crypto` · `currency` · `define` · `diary` · `encode` · `flashcards` · `font` · `github` · `groupvcf` · `hexcolor` · `invoice` · `iplookup` · `mathsolve` · `news` · `ocr` · `password` · `pastebin` · `profile` · `qr` · `qrread` · `remind` · `save` · `schedule` · `shorten` · `speedtest` · `ss` · `sticker` · `tempmail` · `timezone` · `todo` · `toimg` · `topdf` · `tp` · `tts` · `unitconvert` · `vcf` · `vv` · `weather` · `whois` · `wiki`
+### 🔧 Utility `51 commands`
+`Python 3` · `addsticker` · `afk` · `afklist` · `avatar` · `base64` · `bmi` · `calc` · `carbon` · `chart` · `count` · `crypto` · `currency` · `define` · `diary` · `encode` · `flashcards` · `font` · `github` · `groupvcf` · `hexcolor` · `invoice` · `iplookup` · `mathsolve` · `news` · `ocr` · `password` · `pastebin` · `profile` · `qr` · `qrread` · `remind` · `save` · `schedule` · `shorten` · `speedtest` · `ss` · `sticker` · `tempmail` · `timezone` · `todo` · `toimg` · `topdf` · `tp` · `tts` · `unitconvert` · `vcf` · `vv` · `weather` · `whois` · `wiki`
 
 ### 📦 ⚽ football `1 command`
 `quizduel`
@@ -207,5 +204,5 @@ See [LICENSE](LICENSE) for full details.
 
 <p align="center">
   <b>⚡ PHANTOM BOT v6.0.0</b><br/>
-  <i>357 commands · 19 categories · Powered by Phantom</i>
+  <i>343 commands · 18 categories · Powered by Phantom</i>
 </p>
