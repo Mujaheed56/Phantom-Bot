@@ -1,173 +1,211 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/⚡_PHANTOM_BOT-v6.0.0-blueviolet?style=for-the-badge&labelColor=0d1117" alt="Phantom Bot"/>
-</p>
+# Phantom Bot
 
-<p align="center">
-  <b>A powerful WhatsApp bot with 343+ commands</b><br/>
-  <i>AI • Football • Games • Economy • Islamic • Downloads • Converter Suite • Group Management</i>
-</p>
+Self-hosted WhatsApp bot built with Node.js and Baileys featuring 343 commands across AI, downloads, group moderation, media tools, games, economy, and Islamic utilities.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Commands-343+-blue?style=flat-square" alt="Commands"/>
-  <img src="https://img.shields.io/badge/Node.js-18+-green?style=flat-square&logo=node.js" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Baileys-7.0.0--rc13-orange?style=flat-square" alt="Baileys"/>
-  <img src="https://img.shields.io/badge/License-No_Selling-red?style=flat-square" alt="License"/>
-</p>
+![Version](https://img.shields.io/badge/Version-v6.0.0-18181b?style=flat-square)
+![Commands](https://img.shields.io/badge/Commands-343-2563eb?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-18+-16a34a?style=flat-square)
+![Baileys](https://img.shields.io/badge/Baileys-7.0.0--rc13-ea580c?style=flat-square)
+
+> **Don't want deployment stress?** Try **[Phantom Mini](https://mini.usebotforge.app/)** — hosted 24/7 with a web dashboard, remote command console, and instant WhatsApp pairing. Zero server setup required.
 
 ---
 
-## ⚡ Quick Start
+## Quick Start
+
+1. Obtain a `SESSION_ID` from the [Pairing Portal](https://phantom-session-web.onrender.com).
+2. Clone the repository, install dependencies, and configure your `.env` file.
+3. Start the bot process.
 
 ```bash
-# 1. Install dependencies
+git clone https://github.com/Mujaheed56/Phantom-Bot.git
+cd Phantom-Bot
 npm install
-
-# 2. Configure
-#    - Get SESSION_ID from the pairing portal
-#    - Copy .env.example to .env and add your API keys (see table below)
-
-# 3. Start
+cp .env.example .env
 npm start
 ```
 
-> **Pairing Portal:** [phantom-session-web.onrender.com](https://phantom-session-web.onrender.com)
-
 ---
 
-## ⚙️ Configuration
+## Configuration
 
-Edit `.env` (or `config.js`) to customize your bot:
+Configure environment variables in `.env` or edit `config.js` directly. Only `SESSION_ID` and `GEMINI_API_KEY` are required for a working setup.
 
-### 🔑 Session & Core
+### Core Settings
 
-| Setting | Description | Required |
+| Variable | Description | Required |
 |---|---|---|
-| `SESSION_ID` | Session token from pairing portal | ✅ |
-| `OWNER_NUMBER` | Override bot owner phone number | ❌ |
-| `PREFIX` | Command prefix (default: `!`) | ❌ |
-| `AUTO_READ` | Auto-read incoming messages | ❌ |
-| `AUTO_TYPING` | Show typing indicator | ❌ |
-| `TIMEZONE` | Timezone for prayer & reminders (default: `Africa/Lagos`) | ❌ |
+| `SESSION_ID` | Session token generated from the pairing portal | Yes |
+| `OWNER_NUMBER` | Override default owner phone number | Optional |
+| `PREFIX` | Command trigger prefix (default: `!`) | Optional |
+| `AUTO_READ` | Mark incoming messages as read automatically | Optional |
+| `AUTO_TYPING` | Show typing indicator while generating replies | Optional |
+| `TIMEZONE` | Timezone for prayer times and reminders (default: `Africa/Lagos`) | Optional |
 
-### 🤖 AI API Keys
+### AI Providers
 
-| Setting | Get Your Key | Required | Default Model |
+| Variable | Provider | Default Model | Required |
 |---|---|---|---|
-| `GEMINI_API_KEY` | [🔗 Google AI Studio](https://aistudio.google.com/app/apikey) | ✅ | `gemini-3.6-flash` |
-| `GROK_API_KEY` | [🔗 xAI Console](https://console.x.ai/) | ❌ | `grok-4.6` |
-| `OPENAI_API_KEY` | [🔗 OpenAI Platform](https://platform.openai.com/api-keys) | ❌ | `gpt-5.6-sol` |
-| `CLAUDE_API_KEY` | [🔗 Anthropic Console](https://console.anthropic.com/settings/keys) | ❌ | `claude-opus-5` |
-| `PERPLEXITY_API_KEY` | [🔗 Perplexity API](https://www.perplexity.ai/settings/api) | ❌ | `sonar-reasoning` |
-| `DEEPSEEK_API_KEY` | [🔗 DeepSeek Platform](https://platform.deepseek.com/api_keys) | ❌ | `deepseek-v4-pro` |
-| `OPENROUTER_API_KEY` | [🔗 OpenRouter](https://openrouter.ai/keys) | ❌ | `meta-llama/llama-3.3-70b-instruct:free` |
-| `TOGETHER_API_KEY` | [🔗 Together AI](https://api.together.xyz/settings/api-keys) | ❌ | `meta-llama/Llama-3.3-70B-Instruct-Turbo` |
-| `MISTRAL_API_KEY` | [🔗 Mistral Console](https://console.mistral.ai/api-keys/) | ❌ | `mistral-large-latest` |
+| `GEMINI_API_KEY` | [Google AI Studio](https://aistudio.google.com/app/apikey) | `gemini-3.6-flash` | Yes |
+| `GROK_API_KEY` | [xAI Console](https://console.x.ai/) | `grok-4.6` | Optional |
+| `OPENAI_API_KEY` | [OpenAI Platform](https://platform.openai.com/api-keys) | `gpt-5.6-sol` | Optional |
+| `CLAUDE_API_KEY` | [Anthropic Console](https://console.anthropic.com/settings/keys) | `claude-opus-5` | Optional |
+| `PERPLEXITY_API_KEY` | [Perplexity API](https://www.perplexity.ai/settings/api) | `sonar-reasoning` | Optional |
+| `DEEPSEEK_API_KEY` | [DeepSeek Platform](https://platform.deepseek.com/api_keys) | `deepseek-v4-pro` | Optional |
+| `OPENROUTER_API_KEY` | [OpenRouter](https://openrouter.ai/keys) | `meta-llama/llama-3.3-70b-instruct:free` | Optional |
+| `TOGETHER_API_KEY` | [Together AI](https://api.together.xyz/settings/api-keys) | `meta-llama/Llama-3.3-70B-Instruct-Turbo` | Optional |
+| `MISTRAL_API_KEY` | [Mistral Console](https://console.mistral.ai/api-keys/) | `mistral-large-latest` | Optional |
 
-### 🎙️ Voice & Feature API Keys
+### Voice and Feature Keys
 
-| Setting | Get Your Key | Required | Powers |
+| Variable | Provider | Usage | Required |
 |---|---|---|---|
-| `FISH_AUDIO_API_KEY` | [🔗 Fish Audio](https://fish.audio/) | ❌ | Ultra-realistic AI voice synthesis (`s2.1-pro-free`) |
-| `ELEVENLABS_API_KEY` | [🔗 ElevenLabs](https://elevenlabs.io/app/settings/api-keys) | ❌ | Premium AI text-to-speech human voices |
-| `REMOVEBG_API_KEY` | [🔗 Remove.bg](https://www.remove.bg/dashboard#api-key) | ❌ | High-Definition Background removal |
-| `FOOTBALL_API_KEY` | [🔗 API-Football](https://www.api-football.com/) | ❌ | Live scores, standings, player stats |
-
-> 💡 **Tip:** Only `SESSION_ID` and `GEMINI_API_KEY` are required. All other keys are optional — features that need them will show a friendly message if the key is missing.
+| `FISH_AUDIO_API_KEY` | [Fish Audio](https://fish.audio/) | Neural voice synthesis (`s2.1-pro-free`) | Optional |
+| `ELEVENLABS_API_KEY` | [ElevenLabs](https://elevenlabs.io/app/settings/api-keys) | Text-to-speech voice generation | Optional |
+| `REMOVEBG_API_KEY` | [Remove.bg](https://www.remove.bg/dashboard#api-key) | Image background removal | Optional |
+| `FOOTBALL_API_KEY` | [API-Football](https://www.api-football.com/) | Live football scores, tables, and player stats | Optional |
 
 ---
 
-## 📋 Features — 343 Commands
+## Commands (343 across 15 categories)
 
-### 🤖 Ai `18 commands`
+<details>
+<summary><strong>AI</strong> (18)</summary>
+
 `ai` · `chatgpt` · `chatpdf` · `claude` · `deepsearch` · `deepseek` · `editimg` · `gemini` · `grok` · `imagine` · `llama` · `mixtral` · `openrouter` · `perplexity` · `removebg` · `solve` · `translate` · `vision`
 
-### 📦 Converter `4 commands`
-`Bass Boosted` · `tomp3` · `toptt` · `tovideo`
+</details>
 
-### 📥 Download `16 commands`
+<details>
+<summary><strong>Converter</strong> (4)</summary>
+
+`bassboost` · `tomp3` · `toptt` · `tovideo`
+
+</details>
+
+<details>
+<summary><strong>Download</strong> (16)</summary>
+
 `apk` · `facebook` · `img` · `instagram` · `lyrics` · `mediafire` · `mediainfo` · `pinterest` · `play` · `song` · `spotify` · `tiktok` · `twitter` · `wallpaper` · `yt` · `ytsearch`
 
-### 💰 Economy `29 commands`
-`Fruit` · `auction` · `balance` · `bet` · `bounty` · `buy` · `crime` · `daily` · `deposit` · `duel` · `gamble` · `gift` · `heist` · `inventory` · `loan` · `lottery` · `networth` · `payback` · `register` · `rob` · `sell` · `slots` · `trade` · `transfer` · `weekly` · `withdraw` · `work` · `🐟 Small Fish` · `🪨 Stone`
+</details>
 
-### 📦 Flagship / meme `1 command`
-`Phantom Corp`
+<details>
+<summary><strong>Economy</strong> (30)</summary>
 
-### 📦 Football `1 command`
-`Premier League`
+`auction` · `balance` · `bet` · `bounty` · `buy` · `crime` · `daily` · `deposit` · `duel` · `fish` · `gamble` · `gift` · `heist` · `inventory` · `jackpot` · `loan` · `lottery` · `mine` · `networth` · `payback` · `register` · `rob` · `sell` · `slots` · `stocks` · `trade` · `transfer` · `weekly` · `withdraw` · `work`
 
-### 🎮 Fun `40 commands`
-`8ball` · `Vine Boom` · `advice` · `aesthetic` · `birthday` · `choose` · `compatibility` · `compliment` · `confess` · `couple` · `dare` · `emojimix` · `fact` · `fakeinfo` · `flip` · `fortune` · `gaytest` · `hack` · `horoscope` · `joke` · `meme` · `mock` · `pickup` · `quote` · `quotepic` · `rate` · `react` · `reverse` · `roast` · `roll` · `rps` · `say` · `ship` · `simp` · `truth` · `ttt` · `tweet` · `typewriter` · `wasted` · `wordchain`
+</details>
 
-### 🕹️ Games `23 commands`
-`2048` · `Cat` · `Dog` · `Rabbit` · `Slash` · `Slime` · `blackjack` · `charades` · `connect4` · `dungeon` · `emojiguess` · `flagquiz` · `guess` · `hangman` · `mathquiz` · `minesweeper` · `quiz` · `riddle` · `scramble` · `snake` · `typingrace` · `wordle` · `wouldyourather`
+<details>
+<summary><strong>Football</strong> (1)</summary>
 
-### 📌 General `13 commands`
+`football`
+
+</details>
+
+<details>
+<summary><strong>Fun</strong> (40)</summary>
+
+`8ball` · `advice` · `aesthetic` · `birthday` · `choose` · `compatibility` · `compliment` · `confess` · `couple` · `dare` · `emojimix` · `fact` · `fakeinfo` · `flip` · `fortune` · `gaytest` · `hack` · `horoscope` · `joke` · `meme` · `mock` · `pickup` · `quote` · `quotepic` · `rate` · `react` · `reverse` · `roast` · `roll` · `rps` · `say` · `sfx` · `ship` · `simp` · `truth` · `ttt` · `tweet` · `typewriter` · `wasted` · `wordchain`
+
+</details>
+
+<details>
+<summary><strong>Games</strong> (24)</summary>
+
+`2048` · `akinator` · `battle` · `blackjack` · `charades` · `connect4` · `dungeon` · `emojiguess` · `flagquiz` · `guess` · `hangman` · `hunt` · `mathquiz` · `minesweeper` · `pet` · `quiz` · `quizduel` · `riddle` · `rpg` · `scramble` · `snake` · `typingrace` · `wordle` · `wouldyourather`
+
+</details>
+
+<details>
+<summary><strong>General</strong> (13)</summary>
+
 `alive` · `changelog` · `help` · `info` · `menu` · `owner` · `ping` · `repo` · `report` · `stats` · `store` · `support` · `uptime`
 
-### 👥 Group `64 commands`
-`activity` · `add` · `admins` · `analytics` · `announce` · `anonymous` · `antibadword` · `antidelete` · `antiflood` · `antiforeign` · `antilink` · `antispam` · `antistatus` · `ar` · `autoreact` · `ban` · `bizhours` · `chatrank` · `del` · `demote` · `disallow` · `gbackup` · `goodbye` · `groupinfo` · `groupreset` · `grouptransfer` · `hidetag` · `kick` · `kickall` · `leaderboard` · `link` · `list` · `mediaonly` · `members` · `modstats` · `mute` · `muteall` · `notes` · `pin` · `poll` · `promote` · `purge` · `recap` · `resetwarn` · `revoke` · `rules` · `setdesc` · `setgoodbye` · `setgrouppp` · `setname` · `setwelcome` · `sgroupadd` · `slowmode` · `tag` · `tagall` · `tempban` · `unmute` · `votekick` · `warn` · `welcome` · `whisper` · `whitelist` · `wrapped` · `🆕 Newbie`
+</details>
 
-### 🕌 Islamic `26 commands`
-`Adam (AS)` · `Mishary Rashid Alafasy` · `Sahih al-Bukhari` · `asmaul` · `dhikr` · `dua` · `duas99` · `fasting` · `fiqh` · `hajj` · `iftar` · `islamicdate` · `islamichistory` · `islamicname` · `islamicquiz` · `islamicschedule` · `juz` · `prayer` · `quran` · `ramadan` · `sadaqah` · `sahih` · `seerah` · `surah` · `tafsir` · `zakat`
+<details>
+<summary><strong>Group</strong> (64)</summary>
 
-### 🎬 Media `11 commands`
+`activity` · `add` · `admins` · `allowcmd` · `analytics` · `announce` · `anonymous` · `antibadword` · `antidelete` · `antiflood` · `antiforeign` · `antilink` · `antispam` · `antistatus` · `ar` · `autoreact` · `autorole` · `ban` · `bizhours` · `chatrank` · `del` · `demote` · `gbackup` · `goodbye` · `groupinfo` · `groupreset` · `grouptransfer` · `hidetag` · `kick` · `kickall` · `leaderboard` · `link` · `list` · `mediaonly` · `members` · `modstats` · `mute` · `muteall` · `notes` · `pin` · `poll` · `promote` · `purge` · `recap` · `resetwarn` · `revoke` · `rules` · `setdesc` · `setgoodbye` · `setgrouppp` · `setname` · `setwelcome` · `sgroupadd` · `slowmode` · `tag` · `tagall` · `tempban` · `unmute` · `votekick` · `warn` · `welcome` · `whisper` · `whitelist` · `wrapped`
+
+</details>
+
+<details>
+<summary><strong>Islamic</strong> (26)</summary>
+
+`asmaul` · `dhikr` · `dua` · `duas99` · `fasting` · `fiqh` · `hadith` · `hajj` · `iftar` · `islamicdate` · `islamichistory` · `islamicname` · `islamicquiz` · `islamicschedule` · `juz` · `prayer` · `prophet` · `quran` · `quranaudio` · `ramadan` · `sadaqah` · `sahih` · `seerah` · `surah` · `tafsir` · `zakat`
+
+</details>
+
+<details>
+<summary><strong>Media</strong> (11)</summary>
+
 `addtext` · `blur` · `circle` · `deepfry` · `enhance` · `gif` · `grayscale` · `invert` · `pixelate` · `triggered` · `trim`
 
-### 👑 Owner `32 commands`
-`Google Gemini` · `addsudo` · `anticall` · `autoread` · `autoreply` · `autostatusview` · `autotyping` · `block` · `broadcast` · `busautoreply` · `chatbot` · `clear` · `eval` · `exec` · `feedback` · `fullbackup` · `globalban` · `hideinimg` · `logmessages` · `maintenance` · `premium` · `private` · `resetdb` · `restart` · `restore` · `revealimg` · `setprefix` · `shutdown` · `train` · `unblock` · `update` · `voicebot`
+</details>
 
-### 📦 Plugins `1 command`
+<details>
+<summary><strong>Owner</strong> (32)</summary>
+
+`addsudo` · `anticall` · `autoread` · `autoreply` · `autostatusview` · `autotyping` · `block` · `broadcast` · `busautoreply` · `chatbot` · `clear` · `eval` · `exec` · `feedback` · `fullbackup` · `globalban` · `hideinimg` · `logmessages` · `maintenance` · `premium` · `private` · `resetdb` · `restart` · `restore` · `revealimg` · `setprefix` · `setprovider` · `shutdown` · `train` · `unblock` · `update` · `voicebot`
+
+</details>
+
+<details>
+<summary><strong>Plugins</strong> (1)</summary>
+
 `plugins`
 
-### 🔍 Search `11 commands`
+</details>
+
+<details>
+<summary><strong>Search</strong> (11)</summary>
+
 `anime` · `antonym` · `book` · `country` · `detectlang` · `imdb` · `manga` · `nasa` · `recipe` · `synonym` · `urban`
 
-### 📦 Tools `1 command`
-`🎣 Carbon Fishing Rod`
+</details>
 
-### 🔧 Utility `51 commands`
-`Python 3` · `addsticker` · `afk` · `afklist` · `avatar` · `base64` · `bmi` · `calc` · `carbon` · `chart` · `count` · `crypto` · `currency` · `define` · `diary` · `encode` · `flashcards` · `font` · `github` · `groupvcf` · `hexcolor` · `invoice` · `iplookup` · `mathsolve` · `news` · `ocr` · `password` · `pastebin` · `profile` · `qr` · `qrread` · `remind` · `save` · `schedule` · `shorten` · `speedtest` · `ss` · `sticker` · `tempmail` · `timezone` · `todo` · `toimg` · `topdf` · `tp` · `tts` · `unitconvert` · `vcf` · `vv` · `weather` · `whois` · `wiki`
+<details>
+<summary><strong>Utility</strong> (52)</summary>
 
-### 📦 ⚽ football `1 command`
-`quizduel`
+`afk` · `afklist` · `avatar` · `base64` · `bmi` · `calc` · `carbon` · `chart` · `count` · `crypto` · `currency` · `define` · `diary` · `encode` · `flashcards` · `font` · `github` · `groupvcf` · `hexcolor` · `invoice` · `iplookup` · `mathsolve` · `news` · `ocr` · `password` · `pastebin` · `profile` · `qr` · `qrread` · `remind` · `run` · `save` · `schedule` · `shop` · `shorten` · `speedtest` · `ss` · `sticker` · `stickerbank` · `tempmail` · `timezone` · `todo` · `toimg` · `topdf` · `tp` · `tts` · `unitconvert` · `vcf` · `vv` · `weather` · `whois` · `wiki`
 
----
-
-## 🚀 Deployment & Cloud Hosting
-
-### ⚡ BotForge (Official Hosting — Highly Recommended) ⭐
-
-Keep your bot online **24/7 with 99.9% uptime** in just 1-click on **[BotForge](https://www.usebotforge.app/)**!
-
-[![Deploy on BotForge](https://img.shields.io/badge/Deploy%20on-BotForge-6366F1?style=for-the-badge&logo=rocket&logoColor=white)](https://www.usebotforge.app/)
-
-* 🚀 **1-Click Instant Deployment** — Zero technical setup, hassle-free bot launch.
-* ⚡ **99.9% Rock-Solid Uptime** — Auto-restart on crash, ultra-fast servers, 24/7 active runtime.
-* 🛡️ **Session Persistence** — Never lose your WhatsApp authentication or database on redeploys.
-* 📊 **Live Console & Log Monitoring** — Real-time performance metrics, CPU, and RAM tracking.
-* 🌐 **Start Hosting Now:** [https://www.usebotforge.app/](https://www.usebotforge.app/)
+</details>
 
 ---
+
+## Deployment
+
+### Managed Option: Phantom Mini
+
+Don't want deployment stress? Try **[Phantom Mini](https://mini.usebotforge.app/)** — no servers, no environment variables, and no manual pairing strings. Connect your WhatsApp number directly from the web portal and manage settings, AI Twin, Voice Whisperer, and remote commands from the dashboard.
+
+### BotForge (Official Hosting)
+
+Keep your self-hosted instance running 24/7 with automatic restarts and persistent session storage on [BotForge](https://www.usebotforge.app/).
+
+[![Deploy on BotForge](https://img.shields.io/badge/Deploy%20on-BotForge-2563eb?style=for-the-badge)](https://www.usebotforge.app/)
+
+- One-click deployment without manual server provisioning
+- Automatic restarts and persistent WhatsApp auth storage across redeploys
+- Real-time log streaming and CPU/RAM metrics at [usebotforge.app](https://www.usebotforge.app/)
 
 ### Render
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy)
-
-1. Set service type to **Worker**
-2. Add environment variables in dashboard
-3. Deploy from GitHub
+1. Create a **Background Worker** on [Render](https://render.com/deploy) connected to your repository.
+2. Add `SESSION_ID`, `GEMINI_API_KEY`, and any optional keys in Environment Variables.
+3. Deploy using `npm start`.
 
 ### Heroku
-
-[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
 
 ```bash
 heroku create
 git push heroku main
 ```
 
-### Railway / VPS
+### Railway or VPS
 
 ```bash
 git clone https://github.com/Mujaheed56/Phantom-Bot.git
@@ -178,31 +216,25 @@ npm start
 
 ---
 
-## 🔗 Links
+## Links
 
-| | |
+| Resource | URL |
 |---|---|
-| **Official Bot Hosting** | [usebotforge.app (99.9% Uptime)](https://www.usebotforge.app/) |
-| **Repository** | [github.com/Mujaheed56/Phantom-Bot](https://github.com/Mujaheed56/Phantom-Bot) |
-| **Pairing Portal** | [phantom-session-web.onrender.com](https://phantom-session-web.onrender.com) |
-| **WhatsApp Channel** | [Follow for updates](https://whatsapp.com/channel/0029Vb7luTs4NVirFizIEE2A) |
+| Phantom Mini (Hosted) | [mini.usebotforge.app](https://mini.usebotforge.app/) |
+| Official Hosting | [usebotforge.app](https://www.usebotforge.app/) |
+| Pairing Portal | [phantom-session-web.onrender.com](https://phantom-session-web.onrender.com) |
+| Repository | [github.com/Mujaheed56/Phantom-Bot](https://github.com/Mujaheed56/Phantom-Bot) |
+| WhatsApp Channel | [whatsapp.com/channel/0029Vb7luTs4NVirFizIEE2A](https://whatsapp.com/channel/0029Vb7luTs4NVirFizIEE2A) |
 
 ---
 
-## 📜 License
+## License
 
-This project is **free to use, modify, and distribute** under the following conditions:
+Free to use, modify, and distribute under the following terms:
 
-- ❌ **No Selling** — You may NOT sell this bot or any modified version of it
-- ❌ **No Paid Access** — You may NOT charge others to use this bot
-- ✅ **Free Use** — You may use, modify, and share it freely
-- ✅ **Attribution** — Keep the original credits and links intact
+- Commercial sale of this bot or modified derivatives is prohibited.
+- Paid access or commercial bundling is prohibited.
+- Original attribution and repository links must remain intact.
 
-See [LICENSE](LICENSE) for full details.
+See [LICENSE](LICENSE) for complete terms.
 
----
-
-<p align="center">
-  <b>⚡ PHANTOM BOT v6.0.0</b><br/>
-  <i>343 commands · 18 categories · Powered by Phantom</i>
-</p>
