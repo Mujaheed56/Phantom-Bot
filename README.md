@@ -237,4 +237,3 @@ Free to use, modify, and distribute under the following terms:
 - Original attribution and repository links must remain intact.
 
 See [LICENSE](LICENSE) for complete terms.
-
