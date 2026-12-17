@@ -5,7 +5,6 @@ const fs = require("fs");
 const path = require("path");
 const http = require("http");
 
-// Port binding for Web Services (Render, Railway, Koyeb, Heroku)
 const PORT = process.env.PORT || process.env.SERVER_PORT;
 if (PORT) {
   const server = http.createServer((req, res) => {
@@ -35,7 +34,6 @@ async function main() {
     const credsPath = path.resolve(config.SESSION_DIR, "creds.json");
     const hashPath = path.resolve(config.SESSION_DIR, ".session_hash");
 
-    // If SESSION_ID is set in config, check hash or decode
     if (config.SESSION_ID && config.SESSION_ID.trim().length > 0) {
       const crypto = require("crypto");
       const currentHash = crypto.createHash("sha256").update(config.SESSION_ID.trim()).digest("hex");
@@ -46,7 +44,6 @@ async function main() {
         }
       } catch {}
 
-      // If creds.json exists and SESSION_ID hash hasn't changed, preserve active credentials
       if (fs.existsSync(credsPath) && savedHash === currentHash) {
         console.log("[Main] Active session credentials detected and verified. Preserving session keys.");
       } else {

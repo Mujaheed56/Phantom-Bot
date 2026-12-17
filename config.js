@@ -1,7 +1,6 @@
 require("dotenv").config();
 const identity = require("./lib/identity");
 
-// Sanitize env variables (strip non-printable/non-ASCII characters)
 const cleanEnv = (key) => (process.env[key] || "").replace(/[^\x20-\x7E]/g, "").trim();
 
 const config = {
@@ -46,7 +45,6 @@ const config = {
   SESSION_DIR: "./sessions",
 };
 
-// Startup config validation
 function validateConfig() {
   const warnings = [];
   const errors = [];
